@@ -1,0 +1,12 @@
+{
+    "meta": {
+        "module": "cartuave",
+        "uuid": 907350,
+        "checksum": "3ivg6"
+    },
+    "settings": {
+        "retries": 1,
+        "enabled": true,
+        "mode": "production"
+    }
+}
